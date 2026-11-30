@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.png
+*.pdf
+*_daily.csv
+*_folds.csv
+*_training_grid.csv
+*_regimes.csv
+*_prices.csv
+*_report.json
+aapl_results.csv
+results.csv
